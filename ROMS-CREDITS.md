@@ -1,6 +1,6 @@
 # Bundled homebrew ROMs
 
-The games under `roms/` are free, legally redistributable homebrew - not commercial titles. Each is credited below with its author, license, and upstream source (where the corresponding source code lives).
+The games under `roms/` are free, legally redistributable homebrew - not commercial titles. Each is credited below with its author, license, and upstream source (where the corresponding source code lives). The full licence texts are in `roms/licences/`.
 
 ## uCity (`roms/ucity.gbc`)
 

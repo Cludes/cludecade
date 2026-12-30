@@ -73,3 +73,7 @@ Then open http://localhost:8000.
 ## Legal
 
 Emulators are legal. Game ROMs are copyrighted. Use ROMs you are legally entitled to, and do not commit copyrighted ROMs to a public repository (the `.gitignore` blocks common ROM and save extensions by default).
+
+## Licence
+
+Copyright (c) 2026 Cludes. All rights reserved. This project is not open source: you may read the code and run it privately for yourself, but you may not copy, re-host, rebrand or reuse any part of it without written permission. Third-party material stays under its owners' terms. See [LICENSE](LICENSE) for the full terms.
